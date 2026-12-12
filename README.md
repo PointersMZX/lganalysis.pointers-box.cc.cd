@@ -47,4 +47,4 @@ pnpm preview  # 预览构建产物
 
 ## 版权
 
-© 2026 甘露解析（LGAnalysis）. All Rights Reserved.
+Copyright © 2026 LGAnalysis All Rights Reserved
